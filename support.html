@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TransCasa Support / Soutien TransCasa</title>
+<meta name="description" content="Help and contact for TransCasa Bus, TransCasa Driver and TransCasa Dispatch. Aide et contact pour TransCasa.">
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: -apple-system, system-ui, "Segoe UI", Roboto, sans-serif; line-height: 1.6; max-width: 760px; margin: 0 auto; padding: 24px 20px 60px; }
+  h1 { font-size: 1.8rem; } h2 { margin-top: 2rem; } h3 { margin-top: 1.4rem; font-size: 1.05rem; }
+  nav a { margin-right: 14px; }
+  .lang[hidden] { display: none; }
+  .note { opacity: 0.8; font-size: 0.95rem; }
+</style>
+</head>
+<body>
+<nav><a href="#en">English</a><a href="#fr">Français</a><a href="privacy.html">Privacy / Confidentialité</a></nav>
+
+<section id="en" class="lang">
+<h1>TransCasa Support</h1>
+<p>TransCasa has three apps: <strong>TransCasa Bus</strong> for parents, <strong>TransCasa Driver</strong> for school bus drivers, and <strong>TransCasa Dispatch</strong> for transportation staff. You need an invitation code from your school or carrier to sign in.</p>
+
+<h2>Contact us</h2>
+<p>Email: <strong>support@transcasa.ca</strong><br>
+Please include the app name, your school or carrier, and a short description of the problem. Do not send passwords or sign-in codes.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>I do not have an invitation code.</h3>
+<p>Ask your school or carrier. They create invitation codes for parents, drivers and staff.</p>
+<h3>I entered my code and cannot sign in.</h3>
+<p>Check the code for typing errors, then try again. If it still does not work, ask your school or carrier to confirm that the code is still active.</p>
+<h3>I do not receive the text message with the sign-in code.</h3>
+<p>Check that the phone number is correct and that you have cell service. Wait a minute, then request a new code. Your carrier can confirm the number on your account.</p>
+<h3>The bus does not appear on the map.</h3>
+<p>The bus appears only while a driver's run is active. Check the school calendar in the app for days with no bus service.</p>
+<h3>I am a driver and location is not sharing.</h3>
+<p>Start the run in the app and allow location access. In iOS Settings, set TransCasa Driver's location to <em>While Using</em> or <em>Always</em> as the app asks. Sharing stops when the run ends.</p>
+<h3>How do I delete my account?</h3>
+<p>Open <em>Settings</em> in the app and tap <em>Delete my account</em>. See the <a href="privacy.html#en">privacy policy</a> for what is deleted.</p>
+<h3>Notifications do not arrive.</h3>
+<p>Turn on notifications for the app in iOS Settings, then sign in again.</p>
+</section>
+
+<section id="fr" class="lang" hidden>
+<h1>Soutien TransCasa</h1>
+<p>TransCasa compte trois applications : <strong>TransCasa Bus</strong> pour les parents, <strong>TransCasa Driver</strong> pour les chauffeurs d'autobus scolaire et <strong>TransCasa Dispatch</strong> pour le personnel de transport. Vous avez besoin d'un code d'invitation de votre école ou de votre transporteur pour vous connecter.</p>
+
+<h2>Nous joindre</h2>
+<p>Courriel : <strong>support@transcasa.ca</strong><br>
+Indiquez le nom de l'application, votre école ou transporteur, et une brève description du problème. N'envoyez ni mot de passe ni code de connexion.</p>
+
+<h2>Questions fréquentes</h2>
+<h3>Je n'ai pas de code d'invitation.</h3>
+<p>Demandez à votre école ou à votre transporteur. Ce sont eux qui créent les codes pour les parents, les chauffeurs et le personnel.</p>
+<h3>J'ai saisi mon code, mais je ne peux pas me connecter.</h3>
+<p>Vérifiez le code pour des erreurs de frappe, puis réessayez. Si cela ne fonctionne toujours pas, demandez à votre école ou à votre transporteur de confirmer que le code est toujours actif.</p>
+<h3>Je ne reçois pas le message texte avec le code de connexion.</h3>
+<p>Vérifiez que le numéro de téléphone est exact et que vous avez un réseau cellulaire. Attendez une minute, puis demandez un nouveau code. Votre transporteur peut confirmer le numéro associé à votre compte.</p>
+<h3>L'autobus n'apparaît pas sur la carte.</h3>
+<p>L'autobus n'apparaît que pendant un trajet en cours. Consultez le calendrier scolaire dans l'application pour les journées sans service d'autobus.</p>
+<h3>Je suis chauffeur et la position ne se partage pas.</h3>
+<p>Démarrez le trajet dans l'application et autorisez l'accès à la position. Dans les Réglages iOS, réglez la position de TransCasa Driver sur <em>Pendant l'utilisation</em> ou <em>Toujours</em>, selon ce que l'application demande. Le partage cesse à la fin du trajet.</p>
+<h3>Comment supprimer mon compte?</h3>
+<p>Ouvrez <em>Réglages</em> dans l'application et touchez <em>Supprimer mon compte</em>. Consultez la <a href="privacy.html#fr">politique de confidentialité</a> pour savoir ce qui est supprimé.</p>
+<h3>Les notifications n'arrivent pas.</h3>
+<p>Activez les notifications de l'application dans les Réglages iOS, puis reconnectez-vous.</p>
+</section>
+
+<script>
+  function showLang() {
+    const wantFr = location.hash === "#fr";
+    document.getElementById("en").hidden = wantFr;
+    document.getElementById("fr").hidden = !wantFr;
+  }
+  window.addEventListener("hashchange", showLang);
+  if (!location.hash) { history.replaceState(null, "", "#en"); }
+  showLang();
+</script>
+</body>
+</html>
